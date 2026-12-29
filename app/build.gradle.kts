@@ -44,7 +44,7 @@ dependencies {
     implementation("net.java.dev.jna:jna:5.18.1@aar")
 
     // Offline LLM Brain (Gemma / LiteRT-LM)
-    implementation("com.google.ai.edge.litertlm:litertlm-android:0.21.0")
+   // implementation("com.google.ai.edge.litertlm:litertlm-android:0.21.0")
 
     // Coroutines for background work
     implementation("org.jetbrains.kotlinx:kotlinx-coroutines-android:1.9.0")
